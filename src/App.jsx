@@ -21,7 +21,7 @@ function Footer() {
 function Layout({ children }) { return <><Header/>{children}<Footer/></> }
 
 function Home() {
-  const qrUrl = `${window.location.origin}/upload?shop=bontoc-central`
+  const qrUrl = `${window.location.origin}${import.meta.env.BASE_URL}upload?shop=bontoc-central`
   return <Layout>
     <section className="hero"><div className="wrap hero-grid">
       <div><div className="eyebrow">MUNICIPALITY OF BONTOC · MOUNTAIN PROVINCE</div>
